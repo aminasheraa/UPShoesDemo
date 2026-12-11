@@ -83,6 +83,7 @@ namespace ShoesDemo.Pages
                     OrderBtn.Visibility = Visibility.Visible;
                     AddBtn.Visibility = Visibility.Visible;
                 }
+
             }
 
 
