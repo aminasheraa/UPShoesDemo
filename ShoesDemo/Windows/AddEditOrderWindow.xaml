@@ -1,0 +1,71 @@
+﻿<Window x:Class="ShoesDemo.Windows.AddEditOrderWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ShoesDemo.Windows"
+        mc:Ignorable="d"
+        Title="Добавление/редактирование заказа" Height="450" Width="800">
+    <Grid>
+        <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Disabled">
+
+            <Border Style="{StaticResource MainBorder}" Margin="8">
+                <Grid Margin="20">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" x:Name="TitleTB" Text="Добавление заказа" Style="{StaticResource HeaderText}" HorizontalAlignment="Center"
+                           Margin="0,0,0,20"/>
+
+
+                    <Grid Grid.Row="1" Margin="5,0">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <StackPanel Grid.Row="0" Margin="0,6" Orientation="Horizontal" HorizontalAlignment="Center">
+                            <TextBlock Text="Артикул:" Margin="0,0,0,5" VerticalAlignment="Center"/>
+                            <TextBox x:Name="ArticulTB" Width="200" HorizontalAlignment="Stretch" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="1" Margin="0,6" Orientation="Horizontal" HorizontalAlignment="Center">
+                            <TextBlock Text="Статус заказа:" Margin="0,0,0,5" VerticalAlignment="Center"/>
+                            <ComboBox x:Name="OrderStatusCB" DisplayMemberPath="Name" Width="200" HorizontalAlignment="Stretch"/>
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="2" Margin="0,6" Orientation="Horizontal" HorizontalAlignment="Center">
+                            <TextBlock Text="Адрес пункта выдачи:" Margin="0,0,0,5" VerticalAlignment="Center"/>
+                            <TextBox x:Name="AddressTB" Width="200" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" HorizontalAlignment="Stretch"/>
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="3" Margin="0,6" Orientation="Horizontal" HorizontalAlignment="Center">
+                            <TextBlock Text="Дата заказа:" Margin="0,0,0,5" VerticalAlignment="Center"/>
+                            <DatePicker x:Name="DateOfOrderDP" Width="200"/>
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="4" Margin="0,6" Orientation="Horizontal" HorizontalAlignment="Center">
+                            <TextBlock Text="Дата доставки:" Margin="0,0,0,5"/>
+                            <DatePicker x:Name="DateOfDeliveryDP" Width="200" HorizontalAlignment="Stretch"/>
+                        </StackPanel>
+
+                    </Grid>
+
+                    <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+                        <Button x:Name="SaveBtn" Content="Сохранить" Width="140" Height="35" Margin="5" Click="SaveBtn_Click"/>
+                        <Button x:Name="CancelBtn" Content="Отмена" Width="140" Height="35" Margin="5" Click="CancelBtn_Click"/>
+                    </StackPanel>
+
+                </Grid>
+            </Border>
+        </ScrollViewer>
+    </Grid>
+</Window>

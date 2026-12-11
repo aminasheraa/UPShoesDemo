@@ -52,7 +52,7 @@
         </StackPanel>
 
 
-        <ListBox x:Name="ProductLB" Grid.Row="2" d:ItemsSource="{d:SampleData ItemCount=5}" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+        <ListBox x:Name="ProductLB" Grid.Row="2" d:ItemsSource="{d:SampleData ItemCount=5}" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" MouseDoubleClick="ProductLB_MouseDoubleClick">
             <ListBox.ItemTemplate>
                 <DataTemplate>
                     <Border x:Name="ProductBorder" Width="850" Margin="5" Padding="10" Style="{StaticResource MainBorder}">
@@ -91,7 +91,6 @@
                                 <TextBlock Text="{Binding Quantity, StringFormat=Количество sна складе: {0}}" TextWrapping="Wrap" Margin="5"/>
                             </StackPanel>
                             <StackPanel Grid.Column="2" VerticalAlignment="Center">
-                                <Button x:Name="EditBtn" Content="Редактировать товар" Click="EditBtn_Click" Style="{StaticResource AdminBtnSt}"/>
                                 <Button x:Name="DeleteBtn" Content="Удалить товар" Click="DeleteBtn_Click" Style="{StaticResource AdminBtnSt}"/>
                                 <TextBlock  Text="{Binding Discount, StringFormat=Скидка: {0} %}"  TextWrapping="Wrap" Margin="10" ToolTip="Скидка" VerticalAlignment="Center" HorizontalAlignment="Center"/>
                                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" >

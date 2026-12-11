@@ -145,8 +145,8 @@ namespace ShoesDemo.Pages
 
         private void OrderBtn_Click(object sender, RoutedEventArgs e)
         {
-/*            NavigationService.Navigate(new OrderPage(Core.CurrentUser));
-*/        }
+            NavigationService.Navigate(new OrderPage(Core.CurrentUser));
+        }
 
         private void EditBtn_Click(object sender, RoutedEventArgs e)
         {
@@ -191,6 +191,22 @@ namespace ShoesDemo.Pages
         {
             LoadUpdateFilters();
 
+        }
+
+        private void ProductLB_MouseDoubleClick(object sender, MouseButtonEventArgs e)
+        {
+            var product = ProductLB.SelectedItem as Product;
+
+            if (product == null)
+            {
+                MessageBox.Show("Выберите заказ!");
+                return;
+            }
+
+            AddEditProductWindow window = new AddEditProductWindow(product);
+            window.ShowDialog();
+
+            LoadUpdateFilters();
         }
     }
 }
