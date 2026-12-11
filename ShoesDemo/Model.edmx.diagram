@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="0ba548fddbc845a197964f7d9fa428a1" Name="Diagram1">
+        <EntityTypeShape EntityType="DemoShoesModel.Category" Width="1.5" PointX="0.75" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.Manufacturer" Width="1.5" PointX="0.75" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.Order" Width="1.5" PointX="3" PointY="17.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.OrderProduct" Width="1.5" PointX="5.25" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.PickUpPoint" Width="1.5" PointX="0.75" PointY="14.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.Product" Width="1.5" PointX="3" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.ProductSize" Width="1.5" PointX="5.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.Provider" Width="1.5" PointX="0.75" PointY="9.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.Role" Width="1.5" PointX="1.5" PointY="23.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.Shoe" Width="1.5" PointX="0.75" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.Size" Width="1.5" PointX="3" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.Status" Width="1.5" PointX="0.75" PointY="17.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoShoesModel.User" Width="1.5" PointX="0.75" PointY="19.75" IsExpanded="true" />
+        <AssociationConnector Association="DemoShoesModel.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_Product_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_Order_PickUpPoint" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_Order_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_OrderProduct_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_OrderProduct_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_Product_Provider" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_Product_Shoe" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_ProductSize_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_ProductSize_Size" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoShoesModel.FK_User_Role" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
