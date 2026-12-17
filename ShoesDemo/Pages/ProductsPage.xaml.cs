@@ -15,6 +15,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using ShoesDemo.Windows;
+using WSUniversalLib;
 
 namespace ShoesDemo.Pages
 {
@@ -207,6 +208,26 @@ namespace ShoesDemo.Pages
             window.ShowDialog();
 
             LoadUpdateFilters();
+        }
+
+        private void DLLBtn_Click(object sender, RoutedEventArgs e)
+        {
+            Calculation calculation = new Calculation();
+
+            Product product = Core.Context.Product.FirstOrDefault(p => p.ID == 1); // 1 - id выбранного товара, для которого производится расчёт
+
+            if (product != null)
+            {
+                int result = calculation.GetQuantityForOrder(
+                    product.CategoryID,
+                    product.ProviderID,
+                    15,
+                    Convert.ToSingle(product.Price),
+                    Convert.ToSingle(product.Discount)
+                );
+
+                MessageBox.Show("Необходимый объём закупки: " + result);
+            }
         }
     }
 }

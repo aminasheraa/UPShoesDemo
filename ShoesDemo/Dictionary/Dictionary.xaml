@@ -36,15 +36,16 @@
             </MultiDataTrigger>
 
             <DataTrigger Binding="{Binding HasHighDiscount}" Value="True">
-                <Setter Property="Background" Value="#2E8B57" />
+                <Setter Property="BorderBrush" Value="#2E8B57" />
             </DataTrigger>
 
             <DataTrigger Binding="{Binding HasAnythingInPickUpPoint}" Value="True">
-                <Setter Property="Background" Value="LightBlue" />
+                <Setter Property="BorderBrush" Value="LightBlue" />
             </DataTrigger>
         </Style.Triggers>
-        <Setter Property="BorderThickness" Value="2"/>
-        <Setter Property="Background" Value="#7FFF00"/>
+        <Setter Property="BorderThickness" Value="5"/>
+        <Setter Property="Background" Value="White"/>
+        <Setter Property="BorderBrush" Value="#7FFF00"/>
         <Setter Property="Margin" Value="20"/>
         <Setter Property="CornerRadius" Value="20"/>
     </Style>
@@ -91,8 +92,7 @@
                 <Setter Property="Visibility" Value="Collapsed"/>
             </DataTrigger>
 
-            <DataTrigger
-            Binding="{Binding DataContext, RelativeSource={RelativeSource AncestorType={x:Type Page}}}" Value="{x:Null}">
+            <DataTrigger Binding="{Binding DataContext, RelativeSource={RelativeSource AncestorType={x:Type Page}}}" Value="{x:Null}">
                 <Setter Property="Visibility" Value="Collapsed"/>
             </DataTrigger>
 

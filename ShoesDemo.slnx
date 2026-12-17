@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="ShoesDemo/ShoesDemo.csproj" Id="dd3635ca-20c9-409c-aeed-d69e99b03855" />
+  <Project Path="WSUniversalLib/WSUniversalLib.csproj" Id="3651bdd2-59e0-4966-8a3a-9e0ede3c03ad" />
 </Solution>

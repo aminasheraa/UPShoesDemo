@@ -45,7 +45,7 @@
                     <ComboBoxItem Content="Обувь для вас"/>
                 </ComboBox>
             </StackPanel>
-
+            <Button x:Name="DLLBtn" Content="Проверка работы библиотеки" VerticalAlignment="Center" Width="200" Click="DLLBtn_Click"/>
 
 
 
